@@ -11,5 +11,5 @@ Pod::Spec.new do |s|
     s.source            = { :git => 'https://oktapod.quadrant-si.id/framework/opencv.ios.git', :tag => "v#{s.version}" }
 
     s.ios.deployment_target = '9.0'
-    s.ios.vendored_frameworks = 'opencv2.framework'
+    s.ios.vendored_frameworks = 'opencv2.xcframework'
 end  
